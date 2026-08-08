@@ -6,5 +6,6 @@ setuptools
 sklearn
 catboost
 xgboost
+dill
 
--e .
+#-e .
